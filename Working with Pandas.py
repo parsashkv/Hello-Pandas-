@@ -8,3 +8,6 @@ data = {
 }
 df = pd.DataFrame(data, columns=['Names', 'Ages', 'Score'])
 print(df)
+
+df_names = df[['Names']]
+print(df_names)
