@@ -1,0 +1,10 @@
+import pandas as pd
+
+
+data = {
+    'Names' : ['Ali', 'Parsa', 'Mehdi', 'Arash'],
+    'Ages' : [19, 26, 29, 20],
+    'Score' : [78, 89, 65, 91]
+}
+df = pd.DataFrame(data, columns=['Names', 'Ages', 'Score'])
+print(df)
