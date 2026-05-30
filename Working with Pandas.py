@@ -11,3 +11,6 @@ print(df)
 
 df_names = df[['Names']]
 print(df_names)
+
+new_ages = df[['Ages']] + 5
+print(new_ages)
